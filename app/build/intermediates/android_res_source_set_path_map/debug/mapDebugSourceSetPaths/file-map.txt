@@ -1,0 +1,8 @@
+com.k235480106037.hanziflash.app-pngs-0 D:\AndroidProjects\hanziflash-android\app\build\generated\res\pngs\debug
+com.k235480106037.hanziflash.app-updated_navigation_xml-1 D:\AndroidProjects\hanziflash-android\app\build\generated\updated_navigation_xml\debug
+com.k235480106037.hanziflash.app-packageDebugResources-2 D:\AndroidProjects\hanziflash-android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.k235480106037.hanziflash.app-packageDebugResources-3 D:\AndroidProjects\hanziflash-android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.k235480106037.hanziflash.app-debug-4 D:\AndroidProjects\hanziflash-android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.k235480106037.hanziflash.app-debug-5 D:\AndroidProjects\hanziflash-android\app\src\debug\res
+com.k235480106037.hanziflash.app-main-6 D:\AndroidProjects\hanziflash-android\app\src\main\res
+gradleHome-0 C:\Users\Quoc Cuong\.gradle
